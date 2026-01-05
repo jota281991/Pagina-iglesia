@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINISTERIO ALCANZANDO LAS NACIONES </title>
+    <link rel="icon" href="../static/imagenes/logo sonfondo.png" type="image/x-icon">
+    
+    <link rel="stylesheet" href="/static/styles.css"> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="..." crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="sub_header">
+        <div class="logo-container">
+            <img src="../static/imagenes/logo sonfondo.png" alt="Logo">
+        </div>
+        
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#Ministerios">Ministerios</a></li>
+                <li><a href="#Predicas">Predicas</a></li>
+                <li><a href="#Contacto">Contacto</a></li>
+                <li><a href="#Donaciones">Donaciones</a></li>
+            </ul>
+        </nav>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/profile.php?id=100094761591640" target="_blank">
+            <i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/@MinisterioAlcanzandoLasNacione" target="_blank">
+            <i class="fab fa-youtube"></i></a>
+        </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+    <div class="hero-contenido">
+        <h2>UNA IGLESIA CON PROPÓSITO</h2>
+        <p>Bienvenido a nuestra comunidad de fe.</p>
+        
+        <a href="javascript:void(0)" id="btnAgenda" class="boton-principal">Ver Agenda Semanal</a>
+    </div>
+</section>
+
+<div id="modalAgenda" class="modal-overlay">
+    <span class="boton-cerrar">&times;</span>
+    <img src="../static/imagenes/agenda semanal.jpg" class="foto-agenda" alt="Agenda Semanal">
+</div>
+<section id="Ministerios" class="seccion_Ministerios">
+    <h2 class="text-center mb-5">Nuestros Ministerios</h2>
+
+    <div id="ministeriosCarousel" class="carousel slide" data-bs-ride="carousel" 
+        style="max-width: 900px; margin: 0 auto;">
+        
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#ministeriosCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#ministeriosCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#ministeriosCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#ministeriosCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        </div>
+
+        <div class="carousel-inner rounded shadow-lg">
+            
+            <div class="carousel-item active">
+                <img src="../static/imagenes/imangen 1.jpg"class=d-block w-100 carrusel-img-js" alt="Ministerio 1">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Servicio Dominical</h3>
+                    <p>Un tiempo de adoración, comunión y predicación. Domingos: 7:30 AM y 11:00 AM</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="../static/imagenes/imagen2.jpg" class="d-block w-100 carrusel-img-js" alt="Ministerio 2">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Estudio Bíblico</h3>
+                    <p>Profundizamos en las Escrituras en grupos pequeños. Miércoles: 7:00 PM</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="../static/imagenes/imagen3.jpg" class="d-block w-100 carrusel-img-js" alt="Ministerio 3">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Ayuno Congregacional</h3>
+                    <p>Comienza el fin de semana con un tiempo de intercesión. Sábados: 7:00 AM</p>
+                </div>
+            </div>
+            <div class="carousel-item active">
+                <img src="../static/imagenes/imagen4.jpg"class="d-block w-100 carrusel-img-js" alt="Ministerio 1">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Ministerio de Alabanza</h3>
+                    <p>Domingos: 7:30 AM y 11:00 AM</p>
+                </div>
+            </div>
+        </div>
+            
+            
+        <button class="carousel-control-prev" type="button" data-bs-target="#ministeriosCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#ministeriosCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+    </section>
+
+
+    <section id="Predicas" class="seccion Predicas">
+        <h2>Últimas Predicas</h2>
+        <div class="predica-destacada">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/1_TuFFfhVcc?si=yu115VAwsoenLeqd" title="Culto General" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <a href="https://www.youtube.com/@MinisterioAlcanzandoLasNacione" class="boton-secundario">Ver Archivo Completo</a>
+        </div>
+    </section>
+
+    <section id="Contacto" class="seccion-Contacto">
+        <h2>Contáctanos y Visítanos</h2>
+        <div class="contacto-info">
+            
+        </div>
+        <form class="formulario-contacto">
+            <input type="text" placeholder="Tu Nombre" required>
+            <input type="email" placeholder="Tu Email" required>
+            <textarea placeholder="Escribe tu mensaje o petición de oración aquí..." rows="5" required></textarea>
+            <button type="submit" class="boton-principal">Enviar Mensaje</button>
+        </form>
+    </section>
+        <section id="Donaciones" class="seccion-Donaciones">
+            <h2>Apóyanos con tu Donación</h2>
+            <p>Tu generosidad nos ayuda a continuar nuestra misión y ministerios. Puedes donar a través de los siguientes métodos:</p>
+            <ul>
+                <li><strong>Transferencia Bancaria:</strong> Banco XYZ, Cuenta: 123456789, Código SWIFT: XYZB123</li>
+                <li><strong>Plataformas de Pago:</strong> PayPal: paypal.me/MinisterioAlcanzandoLasNaciones</li>
+                <li><strong>Donaciones en Persona:</strong> Durante nuestros servicios dominicales o eventos especiales.</li>
+            </ul>
+            <p>Agradecemos profundamente tu apoyo y compromiso con nuestra comunidad.</p>
+
+    <footer>
+        <p>&copy; 2025 Iglesia MINISTERIO ALCANZANDO LAS NACIONES. Todos los derechos reservados.</p>
+    </footer>
+<script>
+    const modal = document.getElementById("modalAgenda");
+    const btn = document.getElementById("btnAgenda");
+    const span = document.querySelector(".boton-cerrar");
+
+    // Al hacer clic en el botón, se muestra el modal con Flexbox para centrar
+    btn.onclick = function() {
+        modal.style.display = "flex";
+    }
+
+    // Al hacer clic en la X, se oculta
+    span.onclick = function() {
+        modal.style.display = "none";
+    }
+
+    // Si hacen clic fuera de la foto (en el fondo transparente), también se cierra
+    window.onclick = function(event) {
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="..." crossorigin="anonymous"></script>
+</body>
+</html>

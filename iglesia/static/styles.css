@@ -1,0 +1,470 @@
+/* ---------------------------------- */
+/* 1. ESTILOS BASE Y TIPOGRAFÍA */
+/* ---------------------------------- */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+    background-color: rgba(0, 0, 0, 0.356); /* Fondo oscuro transparente */
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    color: white;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+        url('../static/imagenes/FONDO.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    color: white;
+    
+    
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif; /* Fuente más formal para títulos */
+    color: #004d40; /* Verde oscuro (color de la iglesia) */
+}
+
+a {
+    text-decoration: none;
+    color: #00897b; /* Verde turquesa para enlaces */
+}
+
+/* ---------------------------------- */
+/* 2. CABECERA Y NAVEGACIÓN */
+/* ---------------------------------- */
+
+header {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    position: fixed; /* Lo despega de la página y lo deja fijo arriba */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;   /* Asegura que siempre esté por encima del contenido */
+}
+
+
+
+
+/*
+header  {
+    color: white;   
+    margin: 0;
+
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: row;
+    align-items: right;
+}
+
+nav ul li a {
+    color: white;
+    padding: 10px 15px;
+    display: flex;
+    transition: background-color 0.3s;
+    flex-direction: row;
+    align-items: center;
+}
+
+nav ul li a:hover {
+    background-color: #66a19c; /* Un tono más claro al pasar el ratón */
+
+*/
+
+/*nueva cabecera y navegación*/
+
+.header {
+    background-color: #24ca93;
+    color: white;
+    padding: 15px 50px;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+    
+}
+
+.sub_header {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* LOGO a la izquierda, MENU a la derecha */
+    align-items: center; /* Centra todo verticalmente */
+    
+}
+
+.logo-container img {
+    height: 53px; /* Ajusta según el tamaño de tu logo */
+    width: 243px;
+    
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.nav-menu li {
+    margin-left: 30px; /* Espacio entre los enlaces */
+    color: #e0f2f1;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.884);
+}
+
+.nav-menu a {
+    color: #050505;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: 'Arial', sans-serif;
+    text-transform: capitalize;
+    transition: color 0.3s ease;
+    
+}
+
+/* Efecto Hover como el que pediste */
+.nav-menu a:hover {
+    color: #e67e22; /* Color naranja/dorado similar al de la foto */
+}
+
+.logo img {
+    height: 75px; /* Ajusta según el tamaño deseado */
+    width: auto;
+    margin-right: 15px;
+
+}
+
+
+/* ---------------------------------- */
+/* 3. BOTONES Y ESTILOS DE SECCIÓN */
+/* ---------------------------------- */
+
+.seccion {
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: auto;
+    background-color: rgba(245, 243, 243, 0.705);
+    background: rgba(255, 255, 255, 0.05);
+    text-align: center;
+}
+
+.fondo-gris {
+    background-color: #259999;
+}
+
+.boton-principal {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.boton-principal {
+    background-color: #00897b;
+    color: white;
+}
+
+.boton-principal:hover {
+    background-color: #004d40;
+}
+
+.boton-secundario {
+    display: flex;       /* Activa el modo de caja flexible */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center;     /* Centra verticalmente */
+    padding: 10px 20px;
+    margin: 20px auto;
+    border-radius: 5px;
+    width: fit-content;
+    background-color: antiquewhite;
+}
+.boton-secundario {
+    background-color: transparent;
+    border: 2px solid #00897b;
+    color: #00897b;
+    background-color: white;
+}
+
+.boton-secundario:hover {
+    background-color: #e0f2f1;
+}
+
+
+/* ---------------------------------- */
+/* 4. SECCIÓN HERO (INICIO) */
+/* ---------------------------------- */
+
+.hero  {
+    /* Si tienes una imagen de fondo, colócala en la carpeta static y usa esta ruta: */
+    /* background-image: url('imagen_fondo_iglesia.jpg'); */ 
+    background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../static/imagenes/FONDO.jpg'); 
+    background-attachment: fixed; /* Efecto parallax */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    color: white;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Sombra para mejor lectura */
+}
+
+.hero-contenido h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.hero-contenido p {
+    font-size: 1.2em;
+}
+
+
+
+/* ---------------------------------- */
+/* 6. SECCIÓN predica */
+/* ---------------------------------- */
+
+.seccion predica{
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+
+.sermon-destacado iframe {
+    max-width: 100%;
+    height: auto; 
+}
+
+/* ---------------------------------- */
+/* 7. SECCIÓN CONTACTO Y FORMULARIO */
+/* ---------------------------------- */
+
+.formulario-contacto input[type="text"],
+.formulario-contacto input[type="email"],
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.formulario-contacto {
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+/* ---------------------------------- */
+/* 8. PIE DE PÁGINA */
+/* ---------------------------------- */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 0.5em 0;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #00897b;
+    margin: 0 5px;
+}
+
+/* ---------------------------------- */
+/* 9. MEDIA QUERIES (AJUSTES PARA MÓVIL) */
+/* ---------------------------------- */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: fill;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        width: 100%;
+    }
+
+    .grid-servicios {
+        flex-direction: column;
+    }
+
+    .servicio-item {
+        width: 100%; 
+        margin-bottom: 20px;
+    }
+
+    .hero-contenido h2 {
+        font-size: 2em;
+    }
+
+    .sermon-destacado {
+        padding: 15px;
+    }
+}
+
+
+/* --- Estilos específicos para el Carrusel de Bootstrap --- */
+
+/* Clase usada en el HTML para ajustar la imagen */
+.carrusel-img-js {
+    height: 500px; /* Altura fija para todas las imágenes */
+    object-fit: cover; /* Asegura que la imagen cubra el área sin deformarse */
+    filter: brightness(60%); /* Oscurece la imagen para que el texto sea legible */
+}
+
+/* Estilos para el texto superpuesto */
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+    border-radius: 5px;
+    padding: 10px 20px;
+    bottom: 20px !important; 
+}
+
+.carousel-caption h3 {
+    color: white; 
+    font-size: 1.8em;
+    margin-bottom: 5px;
+}
+
+
+/* Fondo oscuro transparente al abrir fotode agenda*/
+.modal-overlay {
+    display: none; /* Oculto por defecto */
+    position: fixed;
+    z-index: 9999; /* Por encima de todo */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85); /* Negro transparente */
+    backdrop-filter: blur(5px); /* Desenfoque de fondo */
+    justify-content: center;
+    align-items: center;
+}
+
+/* La foto de la agenda */
+.foto-agenda {
+    max-width: 90%;
+    max-height: 80vh;
+    border: 3px solid white;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+}
+
+/* El botón X para cerrar */
+.boton-cerrar {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-cerrar:hover {
+    color: #ff0000; /* Color rojo al pasar el mouse */
+}
+
+/*redes sociales*/
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espacio entre cada icono */
+}
+
+.social-icons a {
+    color: rgba(212, 208, 208, 0.856);
+    font-size: 1.2rem; /* Tamaño del icono */
+    transition: transform 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+    
+}
+
+/* Efecto al pasar el mouse (Hover) */
+.social-icons a:hover {
+    color:  #1216f3; /* El color azul de tu diseño */
+    transform: scale(1.2); /* Crece un poquito al tocarlo */
+}
+
+/* Ajuste para el header-container */
+.header-container {
+    display: flex;
+    justify-content: space-between; /* Separa logo, menú e iconos */
+    align-items: center;
+    width: 100%;
+}
+
+.seccion-Donaciones{
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+.seccion-Donaciones li {
+    
+    background: white;
+}
+.seccion-Donaciones p{
+    text-align: center;
+    color: white;
+}
+.seccion-Donaciones h2{
+    color: white;
+    text-align: center;
+}
+
+.seccion-Contacto{
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    color: white;
+}
+
+.seccion-Predicas{
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+.seccion-Predicas h2{
+    color: white;
+    text-align: center;
+}
+
+.seccion_Ministerios h2{
+    text-align: center;
+    color: white;
+}
